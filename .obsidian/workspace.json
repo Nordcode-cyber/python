@@ -1,0 +1,205 @@
+{
+  "main": {
+    "id": "d6c8b1e53ada410c",
+    "type": "split",
+    "children": [
+      {
+        "id": "fabe7c5fe5a5f190",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "59d4ea58c50513b4",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "funciones/parametros.MD",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "parametros"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "3c1e310b4e4ebb8e",
+    "type": "split",
+    "children": [
+      {
+        "id": "cb8c34a517b1ccb3",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "5b9a78da4ceafe6d",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Explorador de archivos"
+            }
+          },
+          {
+            "id": "e28b295f77a4e2e4",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Buscar"
+            }
+          },
+          {
+            "id": "e14dfd4a65d603bc",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Marcadores"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "c7d1f76d5f2de5a5",
+    "type": "split",
+    "children": [
+      {
+        "id": "2bc6d224d8abf270",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "afe74396386c8d1b",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Enlaces entrantes"
+            }
+          },
+          {
+            "id": "c531be4233e5e3a5",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Enlaces salientes"
+            }
+          },
+          {
+            "id": "d6179a3e135dd690",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Etiquetas"
+            }
+          },
+          {
+            "id": "c23f7641a68f846e",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Todas las propiedades"
+            }
+          },
+          {
+            "id": "da69be8416dedbb5",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Esquema"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Abrir selector rápido": false,
+      "graph:Abrir vista gráfica": false,
+      "canvas:Crear nuevo lienzo": false,
+      "daily-notes:Abrir la nota de hoy": false,
+      "templates:Insertar plantilla": false,
+      "command-palette:Abrir paleta de comandos": false,
+      "bases:Crear nueva base": false
+    }
+  },
+  "active": "59d4ea58c50513b4",
+  "lastOpenFiles": [
+    "notes/modulo_math.MD",
+    "notes/interprete.drawio.svg",
+    "recursividad/Recursividad.MD",
+    "variables/Sentencias.MD",
+    "variables/python.drawio.svg",
+    "variables/expresiones.MD",
+    "algoritmos/carrera.py",
+    "algoritmos/Matploit.MD",
+    "algoritmos/mapa.py",
+    "algoritmos/pie.py",
+    "algoritmos/boxplot.py",
+    "algoritmos/barras.py",
+    "algoritmos/dispersion.py",
+    "algoritmos/histograma.py",
+    "algoritmos/plot.py",
+    "algoritmos/plot",
+    "algoritmos/suma.py",
+    "funciones/parametros.MD",
+    "funciones/math.MD"
+  ]
+}
