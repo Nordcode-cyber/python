@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "funciones/parametros.MD",
+                "file": "algoritmos/Matploit.MD",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "parametros"
+              "title": "Matploit"
             }
           }
         ]
@@ -41,7 +41,9 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": false
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
               "title": "Explorador de archivos"
@@ -182,14 +184,16 @@
   },
   "active": "59d4ea58c50513b4",
   "lastOpenFiles": [
+    "Readme.md",
+    "variables/Sentencias.MD",
+    "variables/expresiones.MD",
+    "variables/python.drawio.svg",
+    "recursividad/Recursividad.MD",
     "notes/modulo_math.MD",
     "notes/interprete.drawio.svg",
-    "recursividad/Recursividad.MD",
-    "variables/Sentencias.MD",
-    "variables/python.drawio.svg",
-    "variables/expresiones.MD",
-    "algoritmos/carrera.py",
+    "funciones/parametros.MD",
     "algoritmos/Matploit.MD",
+    "algoritmos/carrera.py",
     "algoritmos/mapa.py",
     "algoritmos/pie.py",
     "algoritmos/boxplot.py",
@@ -199,7 +203,6 @@
     "algoritmos/plot.py",
     "algoritmos/plot",
     "algoritmos/suma.py",
-    "funciones/parametros.MD",
     "funciones/math.MD"
   ]
 }
