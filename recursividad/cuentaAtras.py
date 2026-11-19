@@ -4,5 +4,5 @@ def cuenta_atras(n):
     else:
         print (n)
         cuenta_atras(n-1)
-cuenta_atras(10)
+cuenta_atras(-2)
 

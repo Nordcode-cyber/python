@@ -16,4 +16,4 @@ def graficar_collatz(n):
     plt.show()
 
 # Probamos con el 27, que tiene un camino muy interesante
-graficar_collatz(81)
+graficar_collatz(251)

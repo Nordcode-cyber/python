@@ -4,4 +4,4 @@ def power(base, exponent):
     else:
         return base * power(base, exponent - 1)  # Recursive case
 
-print(power(2, 3))
+print(power(2, 256))
