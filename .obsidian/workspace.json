@@ -11,14 +11,12 @@
             "id": "59d4ea58c50513b4",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "image",
               "state": {
-                "file": "algoritmos/Matploit.MD",
-                "mode": "source",
-                "source": false
+                "file": "pulso.png"
               },
-              "icon": "lucide-file",
-              "title": "Matploit"
+              "icon": "lucide-image",
+              "title": "pulso"
             }
           }
         ]
@@ -184,15 +182,21 @@
   },
   "active": "59d4ea58c50513b4",
   "lastOpenFiles": [
-    "Readme.md",
+    "grafico.png",
+    "Figure_1.png",
+    "pulso.png",
+    "algoritmos/pulso.png",
+    "empleado.py",
+    "estudiantes.py",
+    "variables/python.drawio.svg",
     "variables/Sentencias.MD",
     "variables/expresiones.MD",
-    "variables/python.drawio.svg",
     "recursividad/Recursividad.MD",
     "notes/modulo_math.MD",
     "notes/interprete.drawio.svg",
     "funciones/parametros.MD",
     "algoritmos/Matploit.MD",
+    "Readme.md",
     "algoritmos/carrera.py",
     "algoritmos/mapa.py",
     "algoritmos/pie.py",
@@ -201,8 +205,6 @@
     "algoritmos/dispersion.py",
     "algoritmos/histograma.py",
     "algoritmos/plot.py",
-    "algoritmos/plot",
-    "algoritmos/suma.py",
     "funciones/math.MD"
   ]
 }
