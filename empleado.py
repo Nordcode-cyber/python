@@ -21,7 +21,7 @@ mantenimiento_alto = datos[datos["mantenimiento"] > 73]
 average_by_ventas = datos.groupby("apellido")["mantenimiento"].mean()
 average_by_ventas.plot(kind="bar")
 
-def display_bar(datos):
+def display_bar_mant(datos):
    plt.xlabel("Apellido")
    plt.ylabel("porcentaje % Mantimiento")
    plt.title("Eficiencia mantenimiento")
@@ -44,12 +44,19 @@ def display_console_ventas(datos):
     print("empleados con peor facturacion")
     print(peor_facturacion)
 display_console_ventas(datos)
-display_bar(datos)
-def display_dispersion(datos):
+display_bar_mant(datos)
+def display_dispersion_fact(datos):
    plt.scatter(datos["apellido"], datos["facturacion"])
    plt.xlabel("Facturacion")
    plt.ylabel("Miles de pesos")
    plt.title("Facturacion por empleado")
    plt.show()
-display_dispersion(datos)
+display_dispersion_fact(datos)
+def display_dispersion_quejas(datos):
+   plt.scatter(datos["apellido"], datos["quejas"])
+   plt.xlabel("empleados")
+   plt.ylabel("quejas")
+   plt.title("Quejas por empleado")
+   plt.show()
+display_dispersion_quejas(datos) 
 

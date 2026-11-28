@@ -7,10 +7,10 @@ tiempo = np.linspace(0, 12, 50)
 
 # Simulación de pulso cardíaco (BPM) de Mario y Pepe
 # Ambos empiezan en reposo/calentamiento y sube la intensidad
-pulso_mario = 80 + 8 * tiempo + np.sin(tiempo) * 3
-pulso_pepe = 75 + 9 * tiempo + np.cos(tiempo) * 4
-pulso_maria = 67 + 6 * tiempo + np.cos(tiempo) *2
-pulso_nadia = 53 + 3 * tiempo + np.sin(tiempo) *5
+pulso_mario = 54 + 2 * tiempo + np.sin(tiempo) * 1
+pulso_pepe = 40 + 2 * tiempo + np.cos(tiempo) * 1
+pulso_maria = 50 + 2 * tiempo + np.cos(tiempo) *2
+pulso_nadia = 44 + 3 * tiempo + np.sin(tiempo) *1
 # Crear el gráfico
 plt.figure(figsize=(9, 5))
 
